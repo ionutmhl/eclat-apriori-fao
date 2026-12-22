@@ -1,0 +1,148 @@
+Antecedent,Consecvent,support,confidence,lift,leverage,conviction
+Chicken fresh meat,"Ginger roots, Paprika powder",0.1064,0.7966,2.475,0.0634,3.3342
+Chicken fresh meat,"Cumin seed, Ginger roots",0.105,0.7864,2.3194,0.0597,3.0948
+Cardamom fruit,"Cumin seed, Ginger roots",0.1109,0.7853,2.3159,0.063,3.0778
+Cardamom fruit,"Ginger roots, Paprika powder",0.105,0.7436,2.3103,0.0596,2.6447
+Chicken fresh meat,"Garlic, Ginger roots",0.1041,0.7797,2.3056,0.059,3.0037
+Cardamom fruit,"Garlic, Ginger roots",0.1086,0.7692,2.2747,0.0609,2.868
+"Chicken fresh meat, Paprika powder",Ginger roots,0.1064,0.8363,2.2474,0.059,3.8356
+"Cardamom fruit, Paprika powder",Ginger roots,0.105,0.8256,2.2187,0.0577,3.6007
+"Chicken fresh meat, Cumin seed",Ginger roots,0.105,0.8169,2.1953,0.0572,3.4292
+Chicken fresh meat,"Ginger roots, Turmeric roots",0.1077,0.8068,2.1867,0.0585,3.266
+"Chicken fresh meat, Garlic",Ginger roots,0.1041,0.8127,2.1841,0.0564,3.3527
+Chicken fresh meat,"Ginger roots, Onions",0.1077,0.8068,2.1787,0.0583,3.259
+"Chicken fresh meat, Turmeric roots",Ginger roots,0.1077,0.8068,2.1681,0.058,3.2496
+Chicken fresh meat,Ginger roots,0.1077,0.8068,2.1681,0.058,3.2496
+"Chicken fresh meat, Onions",Ginger roots,0.1077,0.8068,2.1681,0.058,3.2496
+"Chicken fresh meat, Soya bean oil, refined",Ginger roots,0.1068,0.8055,2.1646,0.0575,3.2276
+"Chicken fresh meat, Rice grain, polished",Ginger roots,0.1068,0.8055,2.1646,0.0575,3.2276
+Chicken fresh meat,"Ginger roots, Soya bean oil, refined",0.1068,0.8,2.1604,0.0574,3.1485
+Chicken fresh meat,"Ginger roots, Rice grain, polished",0.1068,0.8,2.1551,0.0573,3.144
+"Cardamom fruit, Cumin seed",Ginger roots,0.1109,0.7955,2.1377,0.059,3.0697
+Cardamom fruit,"Ginger roots, Turmeric roots",0.1109,0.7853,2.1284,0.0588,2.9386
+Cardamom fruit,"Ginger roots, Onions",0.1109,0.7853,2.1206,0.0586,2.9323
+Cardamom fruit,"Ginger roots, Rice grain, polished",0.1109,0.7853,2.1154,0.0585,2.9281
+"Cardamom fruit, Garlic",Ginger roots,0.1086,0.7869,2.1146,0.0573,2.9462
+"Cardamom fruit, Turmeric roots",Ginger roots,0.1109,0.7853,2.1103,0.0584,2.9239
+"Cardamom fruit, Onions",Ginger roots,0.1109,0.7853,2.1103,0.0584,2.9239
+Cardamom fruit,Ginger roots,0.1109,0.7853,2.1103,0.0584,2.9239
+"Cardamom fruit, Rice grain, polished",Ginger roots,0.1109,0.7853,2.1103,0.0584,2.9239
+"Cardamom fruit, Soya bean oil, refined",Ginger roots,0.11,0.7839,2.1065,0.0578,2.9051
+Cardamom fruit,"Ginger roots, Soya bean oil, refined",0.11,0.7788,2.1033,0.0577,2.8473
+"Paprika powder, White sugar",Wheat flour white,0.1168,0.6262,1.8898,0.055,1.7888
+"Chili peppers, White sugar",Wheat flour white,0.1218,0.6142,1.8534,0.0561,1.7329
+"Garlic, White sugar",Wheat flour white,0.1145,0.5981,1.8049,0.0511,1.6637
+"Turmeric roots, White sugar",Wheat flour white,0.1449,0.5937,1.7916,0.064,1.6456
+"Cumin seed, White sugar",Wheat flour white,0.1096,0.5931,1.7899,0.0483,1.6434
+White sugar,Wheat flour white,0.1453,0.5912,1.784,0.0639,1.6354
+"Rice grain, polished, White sugar",Wheat flour white,0.1435,0.5903,1.7814,0.0629,1.6321
+White sugar,"Turmeric roots, Wheat flour white",0.1449,0.5893,1.7809,0.0635,1.6292
+"Soya bean oil, refined, White sugar",Wheat flour white,0.144,0.59,1.7804,0.0631,1.6307
+White sugar,"Soya bean oil, refined, Wheat flour white",0.144,0.5856,1.7746,0.0628,1.6169
+"Onions, White sugar",Wheat flour white,0.1408,0.5879,1.7741,0.0614,1.6225
+White sugar,"Rice grain, polished, Wheat flour white",0.1435,0.5838,1.7739,0.0626,1.6119
+Cardamom fruit,"Cumin seed, Garlic",0.1363,0.9647,1.7583,0.0588,12.8015
+White sugar,"Onions, Wheat flour white",0.1408,0.5727,1.7572,0.0607,1.5777
+Chicken fresh meat,"Cumin seed, Paprika powder",0.1231,0.922,1.7468,0.0526,6.056
+"Potatoes, White sugar",Wheat flour white,0.1059,0.5749,1.735,0.0449,1.573
+Cardamom fruit,"Cumin seed, Paprika powder",0.1268,0.8974,1.7002,0.0522,4.6036
+Chicken fresh meat,"Cumin seed, Garlic",0.1231,0.922,1.6805,0.0499,5.7889
+Chicken fresh meat,"Garlic, Paprika powder",0.1218,0.9119,1.6012,0.0457,4.8847
+Cardamom fruit,"Garlic, Paprika powder",0.124,0.8782,1.5421,0.0436,3.5347
+"Cumin seed, Lentils (dry)",Ginger roots,0.1141,0.5676,1.5253,0.0393,1.452
+Ginger roots,"Cumin seed, Garlic",0.3096,0.8321,1.5166,0.1055,2.6884
+"Cumin seed, Garlic",Ginger roots,0.3096,0.5644,1.5166,0.1055,1.4413
+Ginger roots,"Cumin seed, Paprika powder",0.2965,0.7968,1.5096,0.1001,2.324
+"Cumin seed, Paprika powder",Ginger roots,0.2965,0.5617,1.5096,0.1001,1.4327
+"Cardamom fruit, Ginger roots",Cumin seed,0.1109,1.0,1.4956,0.0368,inf
+"Cardamom fruit, Paprika powder",Cumin seed,0.1268,0.9964,1.4903,0.0417,93.1154
+Cardamom fruit,"Cumin seed, Onions",0.1394,0.9872,1.4885,0.0458,26.2707
+Cardamom fruit,"Cumin seed, Turmeric roots",0.1394,0.9872,1.4845,0.0455,26.1295
+Cardamom fruit,"Cumin seed, Rice grain, polished",0.1394,0.9872,1.4804,0.0452,25.9882
+Cardamom fruit,"Cumin seed, Soya bean oil, refined",0.1385,0.9808,1.4789,0.0449,17.5138
+"Cardamom fruit, Rice grain, polished",Cumin seed,0.1394,0.9872,1.4764,0.045,25.847
+"Cardamom fruit, Turmeric roots",Cumin seed,0.1394,0.9872,1.4764,0.045,25.847
+Cardamom fruit,Cumin seed,0.1394,0.9872,1.4764,0.045,25.847
+"Cardamom fruit, Onions",Cumin seed,0.1394,0.9872,1.4764,0.045,25.847
+"Cardamom fruit, Soya bean oil, refined",Cumin seed,0.1385,0.9871,1.4763,0.0447,25.6813
+"Cardamom fruit, Chili peppers",Cumin seed,0.1032,0.987,1.4762,0.0333,25.5156
+"Cardamom fruit, Garlic",Cumin seed,0.1363,0.9869,1.476,0.0439,25.2671
+"Chicken fresh meat, Ginger roots",Cumin seed,0.105,0.9748,1.4579,0.033,13.1444
+Chicken fresh meat,"Cumin seed, Onions",0.1286,0.9627,1.4516,0.04,9.0325
+"Chicken fresh meat, Paprika powder",Cumin seed,0.1231,0.968,1.4477,0.0381,10.3462
+Chicken fresh meat,"Cumin seed, Turmeric roots",0.1286,0.9627,1.4477,0.0398,8.9839
+Chicken fresh meat,"Cumin seed, Soya bean oil, refined",0.1277,0.9559,1.4414,0.0391,7.6429
+"Chicken fresh meat, Turmeric roots",Cumin seed,0.1286,0.9627,1.4398,0.0393,8.8868
+"Chicken fresh meat, Onions",Cumin seed,0.1286,0.9627,1.4398,0.0393,8.8868
+Chicken fresh meat,Cumin seed,0.1286,0.9627,1.4398,0.0393,8.8868
+"Chicken fresh meat, Rice grain, polished",Cumin seed,0.1277,0.9625,1.4395,0.039,8.8265
+"Chicken fresh meat, Soya bean oil, refined",Cumin seed,0.1277,0.9625,1.4395,0.039,8.8265
+"Chicken fresh meat, Garlic",Cumin seed,0.1231,0.9611,1.4375,0.0375,8.5253
+Chicken fresh meat,"Cumin seed, Rice grain, polished",0.1277,0.9559,1.4336,0.0386,7.5607
+"Cumin seed, Wheat flour white",Ginger roots,0.1268,0.5333,1.4333,0.0383,1.3455
+Cardamom fruit,"Chili peppers, Cumin seed",0.1032,0.7308,1.4086,0.0299,1.7874
+Ginger roots,"Garlic, Paprika powder",0.2965,0.7968,1.3992,0.0846,2.119
+"Garlic, Paprika powder",Ginger roots,0.2965,0.5207,1.3992,0.0846,1.3099
+"Ginger roots, Wheat flour white",Cumin seed,0.1268,0.9333,1.3959,0.0359,4.9706
+Lentils (dry),"Chili peppers, Garlic",0.2399,0.8092,1.3921,0.0676,2.1942
+"Ginger roots, Paprika powder",Cumin seed,0.2965,0.9212,1.3778,0.0813,4.2072
+"Garlic, Ginger roots",Cumin seed,0.3096,0.9157,1.3695,0.0835,3.9291
+Ginger roots,"Cumin seed, Potatoes",0.2571,0.691,1.3678,0.0691,1.6013
+"Cumin seed, Potatoes",Ginger roots,0.2571,0.509,1.3678,0.0691,1.2787
+Ginger roots,"Cumin seed, Soya bean oil, refined",0.3373,0.9063,1.3666,0.0905,3.5955
+Ginger roots,"Cumin seed, Onions",0.3373,0.9063,1.3666,0.0905,3.5955
+"Cumin seed, Soya bean oil, refined",Ginger roots,0.3373,0.5085,1.3666,0.0905,1.2776
+"Cumin seed, Onions",Ginger roots,0.3373,0.5085,1.3666,0.0905,1.2776
+"Ginger roots, Turmeric roots",Cumin seed,0.3368,0.9129,1.3653,0.0901,3.8038
+Cumin seed,"Ginger roots, Turmeric roots",0.3368,0.5037,1.3653,0.0901,1.2716
+Ginger roots,"Cumin seed, Rice grain, polished",0.3382,0.9088,1.3628,0.09,3.6517
+"Cumin seed, Rice grain, polished",Ginger roots,0.3382,0.5071,1.3628,0.09,1.2739
+Cumin seed,Ginger roots,0.3391,0.5071,1.3628,0.0903,1.2739
+Ginger roots,Cumin seed,0.3391,0.9112,1.3628,0.0903,3.7313
+"Ginger roots, Rice grain, polished",Cumin seed,0.3382,0.911,1.3625,0.09,3.7223
+Cumin seed,"Ginger roots, Rice grain, polished",0.3382,0.5058,1.3625,0.09,1.2722
+"Ginger roots, Soya bean oil, refined",Cumin seed,0.3373,0.9108,1.3621,0.0897,3.7132
+"Ginger roots, Onions",Cumin seed,0.3373,0.9108,1.3621,0.0897,3.7132
+Cumin seed,"Ginger roots, Soya bean oil, refined",0.3373,0.5044,1.3621,0.0897,1.2706
+Cumin seed,"Ginger roots, Onions",0.3373,0.5044,1.3621,0.0897,1.2706
+Ginger roots,"Cumin seed, Turmeric roots",0.3368,0.9051,1.3611,0.0893,3.5303
+"Cumin seed, Turmeric roots",Ginger roots,0.3368,0.5065,1.3611,0.0893,1.2722
+"Lentils (dry), Paprika powder",Ginger roots,0.1091,0.5063,1.3606,0.0289,1.2718
+"Ginger roots, Lentils (dry)",Cumin seed,0.1141,0.9065,1.3557,0.0299,3.5431
+"Chili peppers, Ginger roots",Cumin seed,0.2576,0.9017,1.3486,0.0666,3.3725
+"Ginger roots, Potatoes",Cumin seed,0.2571,0.9002,1.3463,0.0661,3.319
+Ginger roots,"Chili peppers, Cumin seed",0.2576,0.6922,1.3343,0.0645,1.5635
+"Cardamom fruit, Chili peppers",Garlic,0.1037,0.9913,1.3329,0.0259,29.5939
+Cardamom fruit,"Garlic, Turmeric roots",0.1381,0.9776,1.3248,0.0339,11.6826
+Cardamom fruit,"Garlic, Soya bean oil, refined",0.1372,0.9712,1.3185,0.0331,9.1335
+"Cardamom fruit, Ginger roots",Garlic,0.1086,0.9796,1.3171,0.0262,12.555
+Cardamom fruit,"Garlic, Rice grain, polished",0.1381,0.9776,1.3167,0.0332,11.4808
+Cardamom fruit,"Garlic, Onions",0.1381,0.9776,1.3167,0.0332,11.4808
+"Cardamom fruit, Rice grain, polished",Garlic,0.1381,0.9776,1.3143,0.033,11.4203
+"Cardamom fruit, Turmeric roots",Garlic,0.1381,0.9776,1.3143,0.033,11.4203
+"Cardamom fruit, Onions",Garlic,0.1381,0.9776,1.3143,0.033,11.4203
+Cardamom fruit,Garlic,0.1381,0.9776,1.3143,0.033,11.4203
+"Cardamom fruit, Soya bean oil, refined",Garlic,0.1372,0.9774,1.3141,0.0328,11.3471
+"Cardamom fruit, Cumin seed",Garlic,0.1363,0.9773,1.3139,0.0326,11.2739
+"Cardamom fruit, Paprika powder",Garlic,0.124,0.9751,1.311,0.0294,10.2856
+Chicken fresh meat,"Garlic, Turmeric roots",0.1281,0.9593,1.3001,0.0296,6.4435
+"Chicken fresh meat, Ginger roots",Garlic,0.1041,0.9664,1.2993,0.024,7.6227
+Chicken fresh meat,"Garlic, Soya bean oil, refined",0.1272,0.9525,1.2933,0.0288,5.5516
+Chicken fresh meat,"Garlic, Onions",0.1281,0.9593,1.2922,0.029,6.3322
+"Chicken fresh meat, Ginger roots",Paprika powder,0.1064,0.9874,1.2906,0.024,18.6392
+Chicken fresh meat,Garlic,0.1281,0.9593,1.2898,0.0288,6.2989
+"Chicken fresh meat, Onions",Garlic,0.1281,0.9593,1.2898,0.0288,6.2989
+"Chicken fresh meat, Turmeric roots",Garlic,0.1281,0.9593,1.2898,0.0288,6.2989
+"Chicken fresh meat, Soya bean oil, refined",Garlic,0.1272,0.959,1.2894,0.0286,6.2561
+"Chicken fresh meat, Rice grain, polished",Garlic,0.1272,0.959,1.2894,0.0286,6.2561
+"Chicken fresh meat, Cumin seed",Garlic,0.1231,0.9577,1.2877,0.0275,6.064
+"Chicken fresh meat, Paprika powder",Garlic,0.1218,0.9573,1.2871,0.0272,5.9999
+Ginger roots,"Garlic, Potatoes",0.2603,0.6995,1.2866,0.058,1.5186
+Chicken fresh meat,"Garlic, Rice grain, polished",0.1272,0.9525,1.283,0.0281,5.4276
+"Ginger roots, Lentils (dry)",Garlic,0.1195,0.9496,1.2768,0.0259,5.0879
+Cardamom fruit,"Chili peppers, Garlic",0.1037,0.734,1.2627,0.0216,1.5741
+Chicken fresh meat,"Onions, Paprika powder",0.1272,0.9525,1.257,0.026,5.1033
+"Lentils (dry), Wheat flour white",Chili peppers,0.1019,0.9414,1.2543,0.0206,4.2582
+Chicken fresh meat,"Paprika powder, Soya bean oil, refined",0.1263,0.9458,1.254,0.0256,4.5322
+"Chicken fresh meat, Cumin seed",Paprika powder,0.1231,0.9577,1.2519,0.0248,5.5604
+Chicken fresh meat,"Paprika powder, Turmeric roots",0.1272,0.9525,1.2502,0.0255,5.0175
